@@ -20,7 +20,9 @@ import numpy as np
 # print("Array after replacing elements greater than 2 with 0:\n", arr)
 
 
-np.random.seed()
+# np.random.seed()
 
-random_array = np.random.randint(1, 101, size=(2, 2))
-print("Random Array:\n", random_array)
+# random_array = np.random.randint(1, 101, size=(2, 2))
+# print("Random Array:\n", random_array)
+
+
